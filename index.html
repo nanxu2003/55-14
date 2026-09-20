@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en-GB" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BISWANT INDUSTRIAL TRADE PRIVATE LIMITED | Digital Twin & Simulation Experts</title>
+    <meta name="description" content="BISWANT INDUSTRIAL TRADE PRIVATE LIMITED specialises in digital twin, simulation, and 3D visualisation technologies. Based in the UK, dedicated to providing digital solutions for industry, smart cities, and forestry.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#050b14',
+                            light: '#0f172a',
+                            accent: '#00f260',
+                            purple: '#0575E6',
+                            text: '#e2e8f0'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'hero-pattern': "linear-gradient(to right bottom, rgba(5, 11, 20, 0.9), rgba(5, 11, 20, 0.8)), url('https://picsum.photos/id/203/1920/1080')",
+                        'tech-grid': "radial-gradient(circle, #1e293b 1px, transparent 1px)"
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Global Style Overrides */
+        body {
+            background-color: #050b14;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #00f260;
+        }
+
+        /* Gradient Text */
+        .text-gradient {
+            background: linear-gradient(135deg, #00f260 0%, #0575E6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Glassmorphism */
+        .glass-card {
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        /* Tech Grid Background */
+        .bg-tech-grid {
+            background-size: 40px 40px;
+        }
+        
+        /* Image Hover Zoom */
+        .img-hover-zoom {
+            overflow: hidden;
+        }
+        .img-hover-zoom img {
+            transition: transform 0.5s ease;
+        }
+        .img-hover-zoom:hover img {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-brand-accent selection:text-brand-dark">
+
+    <nav class="fixed w-full z-50 transition-all duration-300 glass-card border-b border-gray-800" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-brand-accent to-brand-purple rounded-lg flex items-center justify-center text-white text-xl">
+                        <i class="fa-solid fa-cube"></i>
+                    </div>
+                    <span class="font-bold text-xl tracking-wider text-white">BISWANT INDUSTRIAL TRADE</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="text-white hover:text-brand-accent px-3 py-2 rounded-md text-sm font-medium transition-colors">Home</a>
+                        <a href="#solutions" class="text-gray-300 hover:text-brand-accent px-3 py-2 rounded-md text-sm font-medium transition-colors">Solutions</a>
+                        <a href="#technology" class="text-gray-300 hover:text-brand-accent px-3 py-2 rounded-md text-sm font-medium transition-colors">Technology</a>
+                        <a href="#cases" class="text-gray-300 hover:text-brand-accent px-3 py-2 rounded-md text-sm font-medium transition-colors">Case Studies</a>
+                        <a href="#contact" class="bg-white/10 hover:bg-brand-accent hover:text-brand-dark text-white px-5 py-2 rounded-full text-sm font-medium transition-all duration-300 border border-white/20">Get in Touch</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="relative h-screen flex items-center justify-center bg-hero-pattern bg-cover bg-center bg-no-repeat bg-fixed">
+        <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-transparent to-transparent"></div>
+        <div class="relative z-10 text-center px-4 max-w-5xl mx-auto" data-aos="fade-up" data-aos-duration="1000">
+            <div class="inline-block px-4 py-1 mb-6 border border-brand-accent/30 rounded-full bg-brand-accent/10 backdrop-blur-sm">
+                <span class="text-brand-accent text-sm font-mono tracking-widest">DIGITAL TWIN REVOLUTION</span>
+            </div>
+            <h1 class="text-6xl md:text-8xl font-extrabold tracking-tight text-white mb-4 leading-tight text-gradient">
+                BISWANT INDUSTRIAL TRADE PRIVATE LIMITED
+            </h1>
+            <h2 class="text-5xl md:text-7xl font-extrabold tracking-tight text-white mb-6 leading-tight">
+                Building the Digital Twin<br>
+                <span class="text-gradient">of the Physical World</span>
+            </h2>
+            <p class="mt-4 text-xl text-gray-300 max-w-2xl mx-auto mb-10 font-light">
+                BISWANT INDUSTRIAL TRADE PRIVATE LIMITED is dedicated to seamlessly integrating real-world data with virtual models, delivering high-precision simulation solutions for industrial manufacturing, smart cities, and ecological forestry across the UK.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#contact" class="px-8 py-4 bg-gradient-to-r from-brand-accent to-brand-purple text-white font-bold rounded-lg shadow-lg hover:shadow-brand-accent/50 transform hover:-translate-y-1 transition-all">
+                    Start Your Digital Transformation
+                </a>
+                <a href="#solutions" class="px-8 py-4 bg-transparent border border-gray-500 text-gray-300 font-bold rounded-lg hover:bg-white/5 hover:text-white transition-all flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-play"></i> Watch Demo
+                </a>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce text-gray-500">
+            <i class="fa-solid fa-chevron-down text-2xl"></i>
+        </div>
+    </section>
+
+    <div class="bg-brand-light border-y border-gray-800 py-12 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div data-aos="zoom-in" data-aos-delay="0">
+                    <div class="text-4xl font-bold text-white mb-1">3D</div>
+                    <div class="text-sm text-gray-400">High-Precision Visualisation Engine</div>
+                </div>
+                <div data-aos="zoom-in" data-aos-delay="100">
+                    <div class="text-4xl font-bold text-white mb-1">99%</div>
+                    <div class="text-sm text-gray-400">Simulation Accuracy Rate</div>
+                </div>
+                <div data-aos="zoom-in" data-aos-delay="200">
+                    <div class="text-4xl font-bold text-white mb-1">50+</div>
+                    <div class="text-sm text-gray-400">Enterprise Delivery Cases</div>
+                </div>
+                <div data-aos="zoom-in" data-aos-delay="300">
+                    <div class="text-4xl font-bold text-white mb-1">24/7</div>
+                    <div class="text-sm text-gray-400">24/7 Real-Time Data Monitoring</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="py-20 bg-brand-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="text-3xl font-bold text-white mb-6">Where Virtual Meets Reality, <span class="text-brand-accent">Envision Tomorrow</span></h2>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        At BISWANT INDUSTRIAL TRADE PRIVATE LIMITED, we don't just write code—we construct parallel worlds. Leveraging Internet of Things (IoT), big data analytics, and real-time rendering technologies, we map the attributes, states, and performance of physical entities into virtual space.
+                    </p>
+                    <p class="text-gray-400 mb-8 leading-relaxed">
+                        This goes beyond visual replication; it's logical deduction. Through simulation, we help our clients test and iterate in virtual environments, thereby reducing costs, enhancing efficiency, and mitigating risks in the real world.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center text-gray-300">
+                            <i class="fa-solid fa-check-circle text-brand-accent mr-3"></i> Millisecond-level data synchronisation
+                        </li>
+                        <li class="flex items-center text-gray-300">
+                            <i class="fa-solid fa-check-circle text-brand-accent mr-3"></i> Cross-platform WebGL rendering support
+                        </li>
+                        <li class="flex items-center text-gray-300">
+                            <i class="fa-solid fa-check-circle text-brand-accent mr-3"></i> Private deployment ensuring data security
+                        </li>
+                        <li class="flex items-center text-gray-300">
+                            <i class="fa-solid fa-check-circle text-brand-accent mr-3"></i> Scalable cloud-native architecture
+                        </li>
+                        <li class="flex items-center text-gray-300">
+                            <i class="fa-solid fa-check-circle text-brand-accent mr-3"></i> UK-based technical support & consultancy
+                        </li>
+                    </ul>
+                </div>
+                <div class="relative" data-aos="fade-left">
+                    <div class="absolute -inset-4 bg-gradient-to-r from-brand-accent to-brand-purple rounded-2xl blur-lg opacity-30"></div>
+                    <img src="https://picsum.photos/id/4/800/600" alt="Digital Twin Core Concept" class="relative rounded-2xl shadow-2xl border border-gray-700 w-full object-cover h-96">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="py-10 bg-brand-light text-center" id="solutions">
+        <span class="text-brand-accent font-bold tracking-widest text-sm">SOLUTIONS</span>
+        <h2 class="text-3xl text-white font-bold mt-2">Comprehensive Digital Solutions for Every Scenario</h2>
+        <p class="mt-4 text-gray-400 max-w-3xl mx-auto">From industrial automation to environmental conservation, we deliver tailored digital twin solutions that drive operational excellence across the United Kingdom.</p>
+    </div>
+
+    <section class="py-16 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="img-hover-zoom rounded-xl overflow-hidden shadow-2xl h-80 order-2 md:order-1" data-aos="fade-up">
+                <img src="https://picsum.photos/id/119/800/600" alt="Industrial Manufacturing" class="w-full h-full object-cover">
+            </div>
+            <div class="order-1 md:order-2" data-aos="fade-up" data-aos-delay="100">
+                <div class="p-2 bg-blue-900/30 w-12 h-12 rounded flex items-center justify-center mb-4 text-brand-accent"><i class="fa-solid fa-industry text-xl"></i></div>
+                <h3 class="text-2xl font-bold text-white mb-4">Smart Factory & Industrial Simulation</h3>
+                <p class="text-gray-400">Comprehensive modelling for production lines. Real-time monitoring of equipment status (temperature, rotation speed, energy consumption), AI-driven predictive maintenance, and production cycle optimisation. Supports virtual-real commissioning, enabling remote operations and maintenance across UK manufacturing facilities.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-brand-dark bg-tech-grid bg-opacity-5">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-up">
+                <div class="p-2 bg-green-900/30 w-12 h-12 rounded flex items-center justify-center mb-4 text-green-400"><i class="fa-solid fa-tree text-xl"></i></div>
+                <h3 class="text-2xl font-bold text-white mb-4">Smart Forestry & Ecological Monitoring</h3>
+                <p class="text-gray-400">Serving UK's ecological initiatives. Utilising drone photogrammetry and satellite imagery to construct 3D forest resource maps. Simulating wildfire spread patterns, monitoring pest propagation routes, and providing scientific decision-making support for environmental conservation and sustainable woodland management.</p>
+            </div>
+            <div class="img-hover-zoom rounded-xl overflow-hidden shadow-2xl h-80" data-aos="fade-up" data-aos-delay="100">
+                <img src="https://picsum.photos/id/238/800/600" alt="Smart Forestry" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="img-hover-zoom rounded-xl overflow-hidden shadow-2xl h-80 order-2 md:order-1" data-aos="fade-up">
+                <img src="https://picsum.photos/id/180/800/600" alt="Smart City" class="w-full h-full object-cover">
+            </div>
+            <div class="order-1 md:order-2" data-aos="fade-up" data-aos-delay="100">
+                <div class="p-2 bg-purple-900/30 w-12 h-12 rounded flex items-center justify-center mb-4 text-purple-400"><i class="fa-solid fa-city text-xl"></i></div>
+                <h3 class="text-2xl font-bold text-white mb-4">Smart Campus & Building Visualisation</h3>
+                <p class="text-gray-400">Lightweight BIM model processing for transparent management of building internal structures. Integrating security, fire protection, access control, and energy management systems onto a single dashboard, achieving 'one-screen management' for campus operations and rapid emergency response across UK commercial and public sectors.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="technology" class="py-20 bg-gradient-to-b from-brand-dark to-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-16">
+            <h2 class="text-3xl font-bold text-white">Core Technologies Driving Innovation</h2>
+            <p class="mt-4 text-gray-400">We possess full-stack development capabilities from low-level rendering to top-level business logic, leveraging cutting-edge tools and frameworks</p>
+        </div>
+        
+        <!-- Additional Technology Section -->
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6 mb-12">
+            <div class="glass-card p-6 rounded-xl text-center hover:bg-white/5 transition-colors" data-aos="flip-up" data-aos-delay="400">
+                <i class="fa-solid fa-cloud text-4xl text-cyan-500 mb-4"></i>
+                <h4 class="text-white font-bold mb-2">Cloud Infrastructure</h4>
+                <p class="text-xs text-gray-400">AWS, Azure & GCP integration</p>
+            </div>
+            <div class="glass-card p-6 rounded-xl text-center hover:bg-white/5 transition-colors" data-aos="flip-up" data-aos-delay="500">
+                <i class="fa-solid fa-shield-halved text-4xl text-yellow-500 mb-4"></i>
+                <h4 class="text-white font-bold mb-2">Cybersecurity</h4>
+                <p class="text-xs text-gray-400">ISO 27001 compliant systems</p>
+            </div>
+            <div class="glass-card p-6 rounded-xl text-center hover:bg-white/5 transition-colors" data-aos="flip-up" data-aos-delay="600">
+                <i class="fa-solid fa-chart-line text-4xl text-pink-500 mb-4"></i>
+                <h4 class="text-white font-bold mb-2">Predictive Analytics</h4>
+                <p class="text-xs text-gray-400">Machine learning powered insights</p>
+            </div>
+            <div class="glass-card p-6 rounded-xl text-center hover:bg-white/5 transition-colors" data-aos="flip-up" data-aos-delay="700">
+                <i class="fa-solid fa-mobile-screen text-4xl text-indigo-500 mb-4"></i>
+                <h4 class="text-white font-bold mb-2">Mobile Accessibility</h4>
+                <p class="text-xs text-gray-400">iOS & Android responsive design</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="glass-card p-6 rounded-xl text-center hover:bg-white/5 transition-colors" data-aos="flip-up">
+                <i class="fa-solid fa-cube text-4xl text-blue-500 mb-4"></i>
+                <h4 class="text-white font-bold mb-2">WebGL / Three.js</h4>
+                <p class="text-xs text-gray-400">High-performance web-based 3D rendering</p>
+            </div>
+            <div class="glass-card p-6 rounded-xl text-center hover:bg-white/5 transition-colors" data-aos="flip-up" data-aos-delay="100">
+                <i class="fa-solid fa-vr-cardboard text-4xl text-purple-500 mb-4"></i>
+                <h4 class="text-white font-bold mb-2">UE5 / Unity</h4>
+                <p class="text-xs text-gray-400">Next-generation engine high-fidelity simulation</p>
+            </div>
+            <div class="glass-card p-6 rounded-xl text-center hover:bg-white/5 transition-colors" data-aos="flip-up" data-aos-delay="200">
+                <i class="fa-solid fa-database text-4xl text-green-500 mb-4"></i>
+                <h4 class="text-white font-bold mb-2">IoT & Big Data</h4>
+                <p class="text-xs text-gray-400">Massive sensor data concurrent processing</p>
+            </div>
+            <div class="glass-card p-6 rounded-xl text-center hover:bg-white/5 transition-colors" data-aos="flip-up" data-aos-delay="300">
+                <i class="fa-solid fa-microchip text-4xl text-red-500 mb-4"></i>
+                <h4 class="text-white font-bold mb-2">AI Edge Computing</h4>
+                <p class="text-xs text-gray-400">Intelligent analysis & predictive maintenance</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-2xl font-bold text-white mb-12 text-center">Standardised Delivery Process</h2>
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-4 text-center relative">
+                <div class="hidden md:block absolute top-1/2 left-0 w-full h-0.5 bg-gray-700 -z-0 transform -translate-y-1/2"></div>
+                
+                <div class="bg-brand-light relative z-10 p-4" data-aos="fade-up" data-aos-delay="0">
+                    <div class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center mx-auto mb-3 border-2 border-brand-accent text-white font-bold">1</div>
+                    <h4 class="text-white font-medium">Requirements Analysis</h4>
+                    <p class="text-xs text-gray-500 mt-2">Understanding your objectives</p>
+                </div>
+                <div class="bg-brand-light relative z-10 p-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center mx-auto mb-3 border-2 border-brand-accent text-white font-bold">2</div>
+                    <h4 class="text-white font-medium">Prototype Design</h4>
+                    <p class="text-xs text-gray-500 mt-2">Wireframes & validation</p>
+                </div>
+                <div class="bg-brand-light relative z-10 p-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center mx-auto mb-3 border-2 border-brand-accent text-white font-bold">3</div>
+                    <h4 class="text-white font-medium">3D Modelling & Rendering</h4>
+                    <p class="text-xs text-gray-500 mt-2">High-fidelity visualisation</p>
+                </div>
+                <div class="bg-brand-light relative z-10 p-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center mx-auto mb-3 border-2 border-brand-accent text-white font-bold">4</div>
+                    <h4 class="text-white font-medium">Data Integration</h4>
+                    <p class="text-xs text-gray-500 mt-2">IoT & API connectivity</p>
+                </div>
+                <div class="bg-brand-light relative z-10 p-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center mx-auto mb-3 border-2 border-brand-accent text-white font-bold">5</div>
+                    <h4 class="text-white font-medium">Deployment & Handover</h4>
+                    <p class="text-xs text-gray-500 mt-2">Training & support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-20 bg-gradient-to-b from-gray-900 to-brand-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-brand-accent font-bold tracking-widest text-sm">WHY CHOOSE US</span>
+                <h2 class="text-3xl text-white font-bold mt-2">The BISWANT INDUSTRIAL TRADE PRIVATE LIMITED Advantage</h2>
+                <p class="mt-4 text-gray-400 max-w-2xl mx-auto">Delivering excellence in digital transformation across the United Kingdom</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-xl hover:bg-white/5 transition-all duration-300" data-aos="fade-up">
+                    <div class="w-16 h-16 bg-gradient-to-br from-brand-accent to-brand-purple rounded-lg flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-award text-3xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">UK-Based Expertise</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Local team with deep understanding of UK regulatory requirements, industry standards, and business culture. GDPR compliant solutions guaranteed.</p>
+                </div>
+                
+                <div class="glass-card p-8 rounded-xl hover:bg-white/5 transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-headset text-3xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Dedicated Support</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">24/7 technical support with dedicated account managers. Rapid response times and comprehensive training programmes for your team.</p>
+                </div>
+                
+                <div class="glass-card p-8 rounded-xl hover:bg-white/5 transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-gradient-to-br from-purple-500 to-pink-500 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-rocket text-3xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Scalable Solutions</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Future-proof architecture that grows with your business. From pilot projects to enterprise-wide deployments, we've got you covered.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industry Sectors Section -->
+    <section class="py-16 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="text-brand-accent font-bold tracking-widest text-sm">INDUSTRIES WE SERVE</span>
+                <h2 class="text-3xl text-white font-bold mt-2">Sector-Specific Solutions</h2>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="bg-gray-800/50 rounded-lg p-6 text-center hover:bg-gray-700/50 transition-colors cursor-pointer" data-aos="zoom-in">
+                    <i class="fa-solid fa-industry text-4xl text-brand-accent mb-3"></i>
+                    <h4 class="text-white font-medium text-sm">Manufacturing</h4>
+                </div>
+                <div class="bg-gray-800/50 rounded-lg p-6 text-center hover:bg-gray-700/50 transition-colors cursor-pointer" data-aos="zoom-in" data-aos-delay="50">
+                    <i class="fa-solid fa-building-columns text-4xl text-blue-500 mb-3"></i>
+                    <h4 class="text-white font-medium text-sm">Government</h4>
+                </div>
+                <div class="bg-gray-800/50 rounded-lg p-6 text-center hover:bg-gray-700/50 transition-colors cursor-pointer" data-aos="zoom-in" data-aos-delay="100">
+                    <i class="fa-solid fa-bolt text-4xl text-yellow-500 mb-3"></i>
+                    <h4 class="text-white font-medium text-sm">Energy & Utilities</h4>
+                </div>
+                <div class="bg-gray-800/50 rounded-lg p-6 text-center hover:bg-gray-700/50 transition-colors cursor-pointer" data-aos="zoom-in" data-aos-delay="150">
+                    <i class="fa-solid fa-hospital text-4xl text-red-500 mb-3"></i>
+                    <h4 class="text-white font-medium text-sm">Healthcare</h4>
+                </div>
+                <div class="bg-gray-800/50 rounded-lg p-6 text-center hover:bg-gray-700/50 transition-colors cursor-pointer" data-aos="zoom-in" data-aos-delay="200">
+                    <i class="fa-solid fa-train text-4xl text-green-500 mb-3"></i>
+                    <h4 class="text-white font-medium text-sm">Transportation</h4>
+                </div>
+                <div class="bg-gray-800/50 rounded-lg p-6 text-center hover:bg-gray-700/50 transition-colors cursor-pointer" data-aos="zoom-in" data-aos-delay="250">
+                    <i class="fa-solid fa-graduation-cap text-4xl text-purple-500 mb-3"></i>
+                    <h4 class="text-white font-medium text-sm">Education</h4>
+                </div>
+                <div class="bg-gray-800/50 rounded-lg p-6 text-center hover:bg-gray-700/50 transition-colors cursor-pointer" data-aos="zoom-in" data-aos-delay="300">
+                    <i class="fa-solid fa-shop text-4xl text-pink-500 mb-3"></i>
+                    <h4 class="text-white font-medium text-sm">Retail</h4>
+                </div>
+                <div class="bg-gray-800/50 rounded-lg p-6 text-center hover:bg-gray-700/50 transition-colors cursor-pointer" data-aos="zoom-in" data-aos-delay="350">
+                    <i class="fa-solid fa-leaf text-4xl text-emerald-500 mb-3"></i>
+                    <h4 class="text-white font-medium text-sm">Environment</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cases" class="py-20 bg-brand-dark">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-end mb-10">
+                <div>
+                    <span class="text-brand-accent font-bold tracking-widest text-sm">PORTFOLIO</span>
+                    <h2 class="text-3xl text-white font-bold mt-2">Featured Case Studies</h2>
+                    <p class="mt-2 text-gray-400 text-sm">Real results from real UK-based implementations</p>
+                </div>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">View All <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="group relative h-96 rounded-2xl overflow-hidden cursor-pointer" data-aos="fade-up">
+                    <img src="https://picsum.photos/id/142/600/800" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Case Study 1">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-6 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                        <span class="text-brand-accent text-xs font-bold uppercase mb-2 block">UK Forestry Commission</span>
+                        <h3 class="text-xl font-bold text-white mb-2">Forest Fire Emergency Command Digital Twin Platform</h3>
+                        <p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">Integrated GIS mapping with fire detection algorithms, achieving 3-second fire early warning and automated rescue route planning.</p>
+                    </div>
+                </div>
+                 <div class="group relative h-96 rounded-2xl overflow-hidden cursor-pointer" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://picsum.photos/id/201/600/800" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Case Study 2">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-6 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                        <span class="text-brand-accent text-xs font-bold uppercase mb-2 block">Advanced Manufacturing</span>
+                        <h3 class="text-xl font-bold text-white mb-2">Automotive Components Production Line Digital Twin</h3>
+                        <p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">1:1 production line replication, real-time robotic arm movement mapping, improving production yield by 15%.</p>
+                    </div>
+                </div>
+                 <div class="group relative h-96 rounded-2xl overflow-hidden cursor-pointer" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://picsum.photos/id/133/600/800" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Case Study 3">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-6 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                        <span class="text-brand-accent text-xs font-bold uppercase mb-2 block">Smart Water Management</span>
+                        <h3 class="text-xl font-bold text-white mb-2">Watershed Hydrological Simulation System</h3>
+                        <p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">Simulating flood progression, supporting flood control dispatch decisions, protecting lives and property across UK regions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="py-12 bg-white/5 border-y border-gray-800">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="text-center text-gray-500 text-sm mb-8 tracking-widest uppercase">Trusted By</p>
+            <div class="flex flex-wrap justify-center gap-12 items-center opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+                <i class="fa-brands fa-aws text-4xl text-white"></i>
+                <i class="fa-brands fa-google text-4xl text-white"></i>
+                <i class="fa-brands fa-microsoft text-4xl text-white"></i>
+                <i class="fa-brands fa-unity text-4xl text-white"></i>
+                <i class="fa-solid fa-building text-4xl text-white"></i>
+            </div>
+        </div>
+    </div>
+
+    <section class="py-16 bg-brand-light">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <i class="fa-solid fa-quote-left text-4xl text-brand-accent/30 mb-6"></i>
+            <p class="text-xl md:text-2xl text-white font-light italic mb-8">
+                "BISWANT INDUSTRIAL TRADE PRIVATE LIMITED's digital twin solution allowed us to visualise data flow within our factory for the first time. Their technical expertise is solid, particularly in 3D visualisation and real-time data integration. The delivery exceeded our expectations."
+            </p>
+            <div class="flex items-center justify-center gap-4">
+                <img src="https://picsum.photos/id/64/100/100" class="w-12 h-12 rounded-full object-cover border-2 border-brand-accent" alt="Client">
+                <div class="text-left">
+                    <div class="text-white font-bold text-sm">Chief Engineer Thompson</div>
+                    <div class="text-gray-500 text-xs">Head of IT, Major UK Energy Group</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-brand-dark">
+        <div class="max-w-3xl mx-auto px-4">
+            <h2 class="text-2xl font-bold text-white mb-10 text-center">Frequently Asked Questions</h2>
+            <div class="space-y-4">
+                <div class="bg-gray-800 rounded-lg p-6 hover:bg-gray-700 transition-colors cursor-pointer">
+                    <h4 class="text-white font-medium flex justify-between">How long does a digital twin project typically take? <i class="fa-solid fa-plus text-brand-accent"></i></h4>
+                    <p class="text-gray-400 mt-3 text-sm hidden">Depends on project scale and complexity. Single equipment level typically takes 2-4 weeks, campus/production line level usually requires 2-3 months.</p>
+                </div>
+                <div class="bg-gray-800 rounded-lg p-6 hover:bg-gray-700 transition-colors cursor-pointer">
+                    <h4 class="text-white font-medium flex justify-between">How is data security ensured? <i class="fa-solid fa-plus text-brand-accent"></i></h4>
+                    <p class="text-gray-400 mt-3 text-sm hidden">We support complete private deployment (intranet), data doesn't need to be uploaded to the public internet. Combined with encrypted transmission protocols, we ensure enterprise core data security.</p>
+                </div>
+                <div class="bg-gray-800 rounded-lg p-6 hover:bg-gray-700 transition-colors cursor-pointer">
+                    <h4 class="text-white font-medium flex justify-between">What hardware support is required? <i class="fa-solid fa-plus text-brand-accent"></i></h4>
+                    <p class="text-gray-400 mt-3 text-sm hidden">We can run systems on standard browsers using WebGL technology. For ultra-high precision rendering scenarios, we recommend configuring high-performance graphics workstations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-brand-accent/20 to-brand-purple/20">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">Ready to Transform Your Operations?</h2>
+            <p class="text-xl text-gray-300 mb-8">Join leading UK organisations leveraging digital twin technology for competitive advantage</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#contact" class="px-8 py-4 bg-gradient-to-r from-brand-accent to-brand-purple text-white font-bold rounded-lg shadow-lg hover:shadow-brand-accent/50 transform hover:-translate-y-1 transition-all">
+                    Schedule a Demo
+                </a>
+                <a href="#solutions" class="px-8 py-4 bg-transparent border-2 border-white text-white font-bold rounded-lg hover:bg-white/10 transition-all">
+                    Explore Solutions
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-brand-purple/20 rounded-full blur-3xl -z-10"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-brand-accent/10 rounded-full blur-3xl -z-10"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <div data-aos="fade-right">
+                    <h2 class="text-4xl font-bold text-white mb-6">Get in Touch</h2>
+                    <p class="text-gray-400 mb-10">Whether it's technical consultation, commercial partnership, or joining our team, we look forward to hearing from you.</p>
+                    
+                    <div class="space-y-8">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center text-brand-accent">
+                                <i class="fa-solid fa-location-dot text-xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-medium text-white">Office Address</h4>
+                                <p class="text-gray-400 mt-1">103 Bansi Karmahiya, Bankuiyan Siddharthnagar, Bankuiya, 6910583632</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center text-brand-accent">
+                                <i class="fa-solid fa-envelope text-xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-medium text-white">Email Address</h4>
+                                <p class="text-gray-400 mt-1">contact@biswantindustrialtrade.casa</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center text-brand-accent">
+                                <i class="fa-solid fa-phone text-xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-medium text-white">Phone Number</h4>
+                                <p class="text-gray-400 mt-1"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card p-8 rounded-2xl" data-aos="fade-left">
+                    <form class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-300 mb-2">Your Name</label>
+                            <input type="text" class="w-full bg-gray-900/50 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent transition-colors" placeholder="Please enter your name">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-300 mb-2">Contact Details</label>
+                            <input type="text" class="w-full bg-gray-900/50 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent transition-colors" placeholder="Phone number or email">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-300 mb-2">Project Requirements</label>
+                            <textarea rows="4" class="w-full bg-gray-900/50 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent transition-colors" placeholder="Please briefly describe your project requirements..."></textarea>
+                        </div>
+                        <button type="button" class="w-full bg-gradient-to-r from-brand-accent to-brand-purple text-white font-bold py-4 rounded-lg hover:shadow-lg hover:shadow-brand-accent/30 transition-all duration-300">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="w-full h-80 bg-gray-800 relative grayscale hover:grayscale-0 transition-all duration-700">
+        <img src="https://picsum.photos/id/352/1920/400" alt="Map Location" class="w-full h-full object-cover opacity-50">
+        <div class="absolute inset-0 flex items-center justify-center">
+             <div class="bg-brand-dark/80 px-6 py-3 rounded-lg border border-brand-accent/50 backdrop-blur-md">
+                 <p class="text-brand-accent"><i class="fa-solid fa-location-arrow"></i> Location: 103 Bansi Karmahiya, Bankuiyan Siddharthnagar, Bankuiya, 6910583632</p>
+             </div>
+        </div>
+    </div>
+
+    <footer class="bg-black border-t border-gray-900 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <span class="font-bold text-xl tracking-wider text-white block mb-4">BISWANT INDUSTRIAL TRADE</span>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        Specialising in digital twin technology, empowering enterprise digital transformation. We build worlds with code and drive the future with data.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Solutions</h4>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li><a href="#" class="hover:text-brand-accent transition-colors">Smart Factory</a></li>
+                        <li><a href="#" class="hover:text-brand-accent transition-colors">Smart Forestry</a></li>
+                        <li><a href="#" class="hover:text-brand-accent transition-colors">City Brain</a></li>
+                        <li><a href="#" class="hover:text-brand-accent transition-colors">Water Simulation</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">About Us</h4>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li><a href="#" class="hover:text-brand-accent transition-colors">Company Profile</a></li>
+                        <li><a href="#" class="hover:text-brand-accent transition-colors">Our Team</a></li>
+                        <li><a href="#" class="hover:text-brand-accent transition-colors">Careers</a></li>
+                        <li><a href="#" class="hover:text-brand-accent transition-colors">News & Insights</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Subscribe to Updates</h4>
+                    <div class="flex">
+                        <input type="email" placeholder="Enter your email" class="bg-gray-900 border-none rounded-l-md px-4 py-2 text-sm w-full focus:ring-1 focus:ring-brand-accent text-gray-300">
+                        <button class="bg-brand-accent text-brand-dark font-bold px-4 py-2 rounded-r-md hover:bg-white transition-colors">GO</button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-900 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-600 text-sm">© 2024 BISWANT INDUSTRIAL TRADE PRIVATE LIMITED. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-gray-500 hover:text-white transition-colors"><i class="fa-brands fa-weixin text-xl"></i></a>
+                    <a href="#" class="text-gray-500 hover:text-white transition-colors"><i class="fa-brands fa-github text-xl"></i></a>
+                    <a href="#" class="text-gray-500 hover:text-white transition-colors"><i class="fa-solid fa-envelope text-xl"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // 1. Initialise AOS Animations
+        AOS.init({
+            once: true, // Animation plays only once
+            offset: 100, // Trigger offset
+            duration: 800, // Animation duration
+            easing: 'ease-out-cubic',
+        });
+
+        // 2. Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-brand-dark/90', 'backdrop-blur-md', 'shadow-lg');
+                navbar.classList.remove('glass-card'); // Deepen background after scroll
+            } else {
+                navbar.classList.remove('bg-brand-dark/90', 'backdrop-blur-md', 'shadow-lg');
+                navbar.classList.add('glass-card');
+            }
+        });
+
+        // 3. Simple FAQ Toggle Logic
+        const faqItems = document.querySelectorAll('#contact').previousElementSibling?.querySelectorAll('.bg-gray-800');
+        // Using more generic selector due to potential structure changes
+        document.querySelectorAll('section h4').forEach(header => {
+            if(header.querySelector('.fa-plus')) {
+                header.parentElement.addEventListener('click', function() {
+                    const p = this.querySelector('p');
+                    p.classList.toggle('hidden');
+                    const icon = this.querySelector('.fa-plus');
+                    icon.classList.toggle('rotate-45');
+                    icon.style.transition = 'transform 0.3s';
+                });
+            }
+        });
+
+    </script>
+</body>
+</html>
